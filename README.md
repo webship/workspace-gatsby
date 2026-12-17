@@ -1,5 +1,9 @@
 # @webship.co/workspace-gatsby
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-gatsby) · [GitHub](https://github.com/webship/workspace-gatsby) · [Issues](https://github.com/webship/workspace-gatsby/issues) · [Releases](https://github.com/webship/workspace-gatsby/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/gatsby) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Gatsby for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Gatsby site from a starter in a container, builds it to a production build and serves
 it, a Gatsby CLI tool for the sites it built, the
@@ -15,15 +19,17 @@ does not apply to a static site is listed under
 The plugin is made from the reference platform plugin,
 [`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-gatsby   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-gatsby   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate gatsby                            # plugins.gatsby in settings.yml
 bash core/scripts/plugins.sh --install gatsby                             # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure gatsby                           # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require gatsby --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -108,6 +114,10 @@ What that means for the row menus of a Gatsby project:
 | Back up this project | Archives the folder; the database export it also tries has nothing to export and says so |
 | Export the database, import a database, snapshots | Do not apply: there is no database |
 | Users (add or cancel the test users) | Does not apply: there are no accounts |
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
